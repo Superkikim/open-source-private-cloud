@@ -1,0 +1,44 @@
+# Ressources locales, jamais publiées
+local_resources/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.vault_pass*
+vault_pass*
+
+# Ansible
+*.retry
+ansible/.ansible/
+.ansible/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Images disque et ISO
+*.iso
+*.qcow2
+*.img
+*.raw
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+*.swp
+*~
+
+# macOS et éditeurs
+.DS_Store
+.vscode/
+.idea/
+
+# Claude Code (réglages locaux)
+.claude/settings.local.json
